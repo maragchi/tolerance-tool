@@ -30,8 +30,8 @@ h.className=h.className.replace(" has-drawer","");}},1200);})();</script>
 <style>
 /* ==== DEMO：CAD 动态尺寸图（由 gen_site_demo.py 注入，删掉这段即恢复原样）==== */
 .demo-badge{display:inline-block;vertical-align:middle;margin-left:8px;padding:2px 8px;border-radius:999px;
-  background:#fef3c7;border:1px solid #fcd34d;color:#92400e;font-size:11px;font-weight:600;letter-spacing:.5px;vertical-align:2px}
-.cad-intro{font-size:12.5px;color:#475569;line-height:1.85;margin-bottom:14px}
+  background:#fef3c7;border:1px solid #fcd34d;color:#92400e;font-size:13px;font-weight:600;letter-spacing:.5px;vertical-align:2px}
+.cad-intro{font-size:14px;color:#475569;line-height:1.85;margin-bottom:14px}
 .cad-intro b{color:#0f172a}
 .cad-figs{display:grid;grid-template-columns:1fr 1fr;gap:6px}
 .cad-figbox{min-width:0}
@@ -42,7 +42,7 @@ h.className=h.className.replace(" has-drawer","");}},1200);})();</script>
 .cad-figwrap > svg{display:block;width:100%;height:auto}
 /* 图题：塞进图框里、图的正下方 */
 .cad-figcap{margin-top:6px;padding-top:6px;border-top:1px dashed #e2e8f0;text-align:center;
-  font-size:12.5px;font-weight:600;color:#475569}
+  font-size:13px;font-weight:600;color:#475569}
 .cad-figcap span{font-weight:500;color:#2563eb;font-family:ui-monospace,Consolas,monospace}
 /* 放大按钮（右上角）+ 旋转按钮（左上角）+ 全屏查看 */
 .cad-rot{position:absolute;top:5px;left:5px;z-index:2;width:26px;height:26px;padding:0;
@@ -73,12 +73,12 @@ h.className=h.className.replace(" has-drawer","");}},1200);})();</script>
   box-shadow:0 2px 10px rgba(15,23,42,.22)}
 body.cad-zoom-open{overflow:hidden}
 /* 图例：一条一行（横着排太费劲） */
-.cad-legend{display:flex;flex-direction:column;gap:5px;margin-top:12px;font-size:12px;color:#94a3b8;line-height:1.5}
+.cad-legend{display:flex;flex-direction:column;gap:5px;margin-top:12px;font-size:13px;color:#64748b;line-height:1.5}
 .cad-legend .lg-item{display:flex;align-items:center;gap:8px}
 .cad-legend i{display:inline-block;width:10px;height:10px;border-radius:2px;flex-shrink:0}
-.cad-note{font-size:12px;color:#64748b;margin-top:8px;line-height:1.85}
+.cad-note{font-size:13px;color:#64748b;margin-top:8px;line-height:1.85}
 .cad-note b{color:#0f172a;font-family:ui-monospace,Consolas,monospace}
-.cad-dim{color:#94a3b8}
+.cad-dim{color:#64748b}
 @media(max-width:680px){.cad-figs{grid-template-columns:1fr}}
 /* keyway 页：断面图标题居中（这页的图块标题不加标签） */
 .kw-fig .dwg-head{justify-content:center}
@@ -113,33 +113,33 @@ var _hmt=_hmt||[];(function(){if(window.__NO_ANALYTICS__)return;var hm=document.
 
 <style>
 h1 { font-size: 22px; margin-bottom: 6px; text-align: center; }
-.subtitle { color: #666; font-size: 13px; margin-bottom: 18px; text-align: center; }
+.subtitle { color: #666; font-size: 14px; margin-bottom: 18px; text-align: center; }
 .subtitle a { color: #2563eb; text-decoration: none; }
 .subtitle a:hover { text-decoration: underline; }
 /* 数据依据：从顶部挪到页尾，做一条不抢视线的说明 */
-.verify-badge { background: #f0fdf4; border: 1px solid #bbf7d0; border-radius: 8px; padding: 9px 13px; margin: 18px 0 0; font-size: 11.5px; color: #166534; line-height: 1.7; }
+.verify-badge { background: #f0fdf4; border: 1px solid #bbf7d0; border-radius: 8px; padding: 9px 13px; margin: 18px 0 0; font-size:13px; color: #166534; line-height: 1.7; }
 
 .input-row { display: flex; gap: 16px; align-items: flex-end; flex-wrap: wrap; }
 .input-group input { width: 140px; }
-.hint { font-size: 12px; color: #888; margin-top: 8px; }
+.hint { font-size:13px; color:#64748b; margin-top: 8px; }
 
 .fit-toggle { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 4px; }
 .fit-btn { padding: 7px 14px; border: 1.5px solid #ddd; border-radius: 8px; background: #fff; color: #555; font-size: 13px; cursor: pointer; transition: all .15s; text-align: center; }
 .fit-btn:hover { border-color: #93b4f5; color: #2563eb; }
 .fit-btn.active { border-color: #2563eb; background: #2563eb; color: #fff; }
-.fit-btn small { display: block; font-size: 11px; opacity: .85; margin-top: 2px; }
+.fit-btn small { display: block; font-size:13px; opacity: 1; margin-top: 2px; }
 
 .result-highlight { display: flex; align-items: baseline; gap: 10px; margin: 4px 0 4px; padding: 16px 18px; background: linear-gradient(135deg,#eff6ff,#f0f9ff); border-radius: 10px; border-left: 4px solid #2563eb; flex-wrap: wrap; }
 .result-value { font-size: 34px; font-weight: 700; color: #1a1a1a; font-family: Consolas, monospace; line-height: 1; }
 .result-unit { font-size: 14px; color: #666; }
-.result-label { font-size: 13px; color: #888; }
+.result-label { font-size: 13px; color:#64748b; }
 
-.group-title { font-size: 12px; color: #2563eb; font-weight: 600; margin: 14px 0 6px; letter-spacing: .5px; }
+.group-title { font-size:13px; color: #2563eb; font-weight: 600; margin: 14px 0 6px; letter-spacing: .5px; }
 .info-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
 .info-item { padding: 11px 12px; background: #f9fafb; border-radius: 8px; border: 1px solid #f0f1f3; }
-.info-item .info-label { font-size: 12px; color: #888; margin-bottom: 4px; }
+.info-item .info-label { font-size:13px; color:#64748b; margin-bottom: 4px; }
 .info-item .info-value { font-size: 15px; color: #1a1a1a; font-weight: 600; font-family: Consolas, monospace; }
-.info-item .info-sub { font-size: 11px; color: #2563eb; margin-top: 2px; font-family: Consolas, monospace; }
+.info-item .info-sub { font-size:13px; color: #2563eb; margin-top: 2px; font-family: Consolas, monospace; }
 
 .action-row { display: flex; gap: 8px; margin-top: 18px; flex-wrap: wrap; }
 .act-btn { padding: 9px 18px; border: 1.5px solid #d0d5dd; border-radius: 8px; background: #fff; color: #444; font-size: 13px; cursor: pointer; transition: all .15s; }
@@ -151,8 +151,8 @@ details { margin-top: 16px; border-top: 1px dashed #e5e7eb; padding-top: 12px; }
 details summary { cursor: pointer; font-size: 13px; color: #555; }
 details summary:hover { color: #2563eb; }
 
-.note-list { margin: 10px 0 0; padding-left: 18px; font-size: 12.5px; color: #666; line-height: 1.8; }
-.tip-box { margin-top: 14px; padding: 12px 14px; background: #fef3c7; border: 1px solid #fcd34d; border-radius: 8px; font-size: 12.5px; color: #78350f; line-height: 1.8; }
+.note-list { margin: 10px 0 0; padding-left: 18px; font-size:13px; color: #666; line-height: 1.8; }
+.tip-box { margin-top: 14px; padding: 12px 14px; background: #fef3c7; border: 1px solid #fcd34d; border-radius: 8px; font-size:13px; color: #78350f; line-height: 1.8; }
 .tip-box b { color: #92400e; }
 
 .toast { position: fixed; bottom: 30px; left: 50%; transform: translateX(-50%); background: #1a1a1a; color: #fff; padding: 8px 20px; border-radius: 20px; font-size: 13px; opacity: 0; transition: opacity .25s; pointer-events: none; z-index: 100; }
@@ -172,10 +172,10 @@ details summary:hover { color: #2563eb; }
 /* 键槽断面图区块（CAD 渲染） */
 .dwg-block{margin-top:18px;border:1px solid #e2e8f0;border-radius:12px;padding:16px;background:#f8fafc}
 .dwg-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:10px;font-size:13px;font-weight:600;color:#0f172a}
-.dwg-tag{font-size:11px;font-weight:500;color:#2563eb;background:#eff6ff;border:1px solid #bfdbfe;border-radius:999px;padding:2px 9px}
+.dwg-tag{font-size:13px;font-weight:500;color:#2563eb;background:#eff6ff;border:1px solid #bfdbfe;border-radius:999px;padding:2px 9px}
 .dwg-fig{background:#fff;border:1px solid #e2e8f0;border-radius:8px;padding:6px}
 .dwg-fig img{display:block;width:100%;max-width:620px;margin:0 auto;height:auto}
-.dwg-note{font-size:11.5px;color:#94a3b8;margin-top:9px;line-height:1.7}
+.dwg-note{font-size:13px;color:#64748b;margin-top:9px;line-height:1.7}
 
 /* ==== 本页专属：左右布局（左＝查询，右＝断面图）====
    全站默认容器 800px 放不下并排，本页单独放宽到 1140px。
@@ -199,9 +199,9 @@ body{max-width:1240px}
 /* 输入区：轴径一行；联结类型三个按钮已挪进下面的结果行（见 .result-highlight .fit-toggle） */
 /* 联结类型三按钮：放进"键尺寸 b×h"那块里、独占一行 —— 与它决定的结果同框，省掉原来的标签行 + 右侧重复徽标 */
 .result-highlight .fit-toggle{display:flex;gap:6px;flex-wrap:wrap;margin:6px 0 0;width:100%}
-.result-highlight .fit-btn{flex:1 1 0;min-width:0;padding:6px 8px;font-size:12px;line-height:1.35}
-.result-highlight .fit-btn small{font-size:10.5px;margin-top:1px;white-space:nowrap}
-.fit-desc{font-size:12px;color:#888;margin:7px 0 0;line-height:1.6}
+.result-highlight .fit-btn{flex:1 1 0;min-width:0;padding:6px 8px;font-size:13px;line-height:1.35}
+.result-highlight .fit-btn small{font-size:13px;margin-top:1px;white-space:nowrap}
+.fit-desc{font-size:13px;color:#64748b;margin:7px 0 0;line-height:1.6}
 
 /* 标注与使用说明：默认收起（重点是易错点，想看的再展开） */
 .notes-fold{margin:0;border:0;padding:0}
@@ -210,7 +210,7 @@ body{max-width:1240px}
 .notes-fold>summary::-webkit-details-marker{display:none}
 .notes-fold>summary::before{content:"▸";color:#2563eb;font-size:12px;line-height:1;transition:transform .18s}
 .notes-fold[open]>summary::before{transform:rotate(90deg)}
-.notes-fold .fold-hint{font-size:12px;font-weight:400;color:#9aa3af}
+.notes-fold .fold-hint{font-size:13px;font-weight:400;color:#64748b}
 .notes-fold .note-list{margin-top:12px}
 /* 说明里的重点词：标准/尺寸=蓝，易错/禁止=红，查表提示=棕，代号=等宽底纹 */
 .hl{color:#2563eb;font-weight:600}
@@ -236,7 +236,7 @@ body{max-width:1240px}
 .kw-head .picker .picker-toggle{width:56px;font-size:14px}
 @media (max-width:430px){
   .kw-head .input-group{gap:8px}
-  .kw-head .input-group label{font-size:12.5px}
+  .kw-head .input-group label{font-size:13px}
   .kw-head .dim-input{font-size:20px;padding:13px 8px}
 }
 .kw-head .hint{text-align:center}
@@ -244,7 +244,7 @@ body{max-width:1240px}
 /* 顶栏下面那两行（面包屑 + 说明）：标题已经在顶栏里，这里尽量压扁，把纵向空间让给查询区 */
 .page-sub{margin:0 0 10px}
 .page-sub .breadcrumb{margin-bottom:3px;text-align:center}
-.page-sub .subtitle{margin-bottom:0;text-align:center;font-size:12.5px}
+.page-sub .subtitle{margin-bottom:0;text-align:center;font-size:13px}
 .kw-head .result-value{font-size:30px}
 .kw-head .group-title,.kw-detail .group-title{margin:8px 0 4px}
 .kw-head .info-item,.kw-detail .info-item{padding:8px 10px}
@@ -268,8 +268,8 @@ body{max-width:1240px}
 
 /* 全档位速查表 */
 .ref-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
-.ref-wrap table.data-table{font-family:Consolas,monospace;font-size:12.5px;min-width:800px}
-.ref-wrap table.data-table th{white-space:nowrap;font-size:11.5px}
+.ref-wrap table.data-table{font-family:Consolas,monospace;font-size:13px;min-width:800px}
+.ref-wrap table.data-table th{white-space:nowrap;font-size:13px}
 .ref-wrap table.data-table td{white-space:nowrap}
 .ref-wrap table.data-table tbody tr:hover{background:#f8fbff}
 .ref-wrap table.data-table tr.hit td{background:#dbeafe;font-weight:600;color:#1e40af}
@@ -294,11 +294,11 @@ body{max-width:1240px}
 .kw-head .answer-card{margin:6px 0 2px}
 .kw-card .answer-title .nw{white-space:nowrap}
 .kw-card .fit-toggle{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0 6px}
-.kw-card .fit-btn{flex:1 1 0;min-width:0;padding:6px 8px;font-size:12px;line-height:1.35}
-.kw-card .fit-btn small{font-size:10.5px;margin-top:1px;white-space:nowrap}
+.kw-card .fit-btn{flex:1 1 0;min-width:0;padding:6px 8px;font-size:13px;line-height:1.35}
+.kw-card .fit-btn small{font-size:13px;margin-top:1px;white-space:nowrap}
 .kw-dims{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:4px}
 .kw-dim{background:#fff;border:1px solid #e2e8f0;border-radius:8px;padding:8px 10px;min-width:0}
-.kw-dim-h{font-size:12.5px;font-weight:700;color:#2563eb;margin:0 0 2px}
+.kw-dim-h{font-size:13px;font-weight:700;color:#2563eb;margin:0 0 2px}
 .kw-dim .answer-line{font-size:13.5px;line-height:1.6}
 .kw-dim .kw-mark{margin-top:3px;padding-top:3px;border-top:1px dashed #e2e8f0;color:#0f172a}
 .kw-dim .kw-mark b{font-family:Consolas,monospace}
@@ -1197,7 +1197,7 @@ function symTol(b){
    下面这个占位块 + pickShotDia/SHOT_ROWS 是旧方案（按档位换烘焙图）留下的，保留备查、已不再使用。 */
 var FIG_PLACEHOLDER='<div class="dwg-block"><div class="dwg-head"><span>键槽断面图</span>'
   +'<span class="dwg-tag">GB/T 1095 · CAD 渲染</span></div>'
-  +'<div class="dwg-fig" style="padding:34px 14px;text-align:center;color:#94a3b8;font-size:12.5px">'
+  +'<div class="dwg-fig" style="padding:34px 14px;text-align:center;color:#64748b;font-size:13px">'
   +'输入 6~500mm（毫米） 范围内的有效轴径后，这里显示键槽断面图</div></div>';
 
 /* 全档位速查表（数据源同查询，命中行高亮） */

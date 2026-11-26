@@ -52,11 +52,11 @@ var _hmt=_hmt||[];(function(){if(window.__NO_ANALYTICS__)return;var hm=document.
 </script>
 <style>
 h1 { font-size: 22px; margin-bottom: 2px; }
-.subtitle { color: #666; font-size: 13px; margin-bottom: 20px; }
+.subtitle { color: #666; font-size: 14px; margin-bottom: 20px; }
 .subtitle a { color: #2563eb; text-decoration: none; }
 .subtitle a:hover { text-decoration: underline; }
 .tabs { display: flex; border-bottom: 2px solid #e5e7eb; margin-bottom: 16px; }
-.tab { padding: 10px 24px; font-size: 15px; cursor: pointer; border-bottom: 2px solid transparent; margin-bottom: -2px; color: #888; transition: all .2s; user-select: none; }
+.tab { padding: 10px 24px; font-size: 15px; cursor: pointer; border-bottom: 2px solid transparent; margin-bottom: -2px; color:#5d6e86; transition: all .2s; user-select: none; }
 .tab:hover { color: #333; }
 .tab.active { color: #2563eb; border-bottom-color: #2563eb; font-weight: 600; }
 .input-group input, .input-group select { width: 140px; }
@@ -69,12 +69,12 @@ h1 { font-size: 22px; margin-bottom: 2px; }
 .result-highlight { display: flex; align-items: baseline; gap: 8px; margin: 16px 0; padding: 16px; background: linear-gradient(135deg,#eff6ff,#f0f9ff); border-radius: 8px; border-left: 4px solid #2563eb; }
 .result-value { font-size: 32px; font-weight: 700; color: #1a1a1a; font-family: Consolas, monospace; }
 .result-unit { font-size: 14px; color: #666; }
-.result-label { font-size: 13px; color: #888; }
+.result-label { font-size: 13px; color:#64748b; }
 .info-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 12px; }
 .info-item { padding: 12px; background: #f9fafb; border-radius: 6px; }
-.info-item .info-label { font-size: 12px; color: #888; margin-bottom: 4px; }
+.info-item .info-label { font-size:13px; color:#64748b; margin-bottom: 4px; }
 .info-item .info-value { font-size: 14px; color: #1a1a1a; font-weight: 500; }
-.verify-badge { background: #d1fae5; border: 1px solid #34d399; border-radius: 6px; padding: 8px 12px; margin-bottom: 12px; font-size: 12px; color: #065f46; }
+.verify-badge { background: #d1fae5; border: 1px solid #34d399; border-radius: 6px; padding: 8px 12px; margin-bottom: 12px; font-size:13px; color: #065f46; }
 @media(max-width:500px){ .info-grid{grid-template-columns:1fr} }
 @media(max-width:600px){
   h1{font-size:18px}
@@ -85,7 +85,7 @@ h1 { font-size: 22px; margin-bottom: 2px; }
   button{width:100%}
   .result-value{font-size:24px}
   .info-grid{grid-template-columns:1fr}
-  table.data-table{font-size:11px}
+  table.data-table{font-size:13px}
   table.data-table th,table.data-table td{padding:4px 4px}
 }
 /* ===== 结果优先：先给结果卡（组件见 /css/result-card.css），原结果块收进「显示详细数据」 ===== */
@@ -154,7 +154,7 @@ h1 { font-size: 22px; margin-bottom: 2px; }
         <select id="gradeSelect" class="code-select"></select>
       </div>
       <div class="input-group" id="diaGroup" style="display:none">
-        <label>直径 d (mm/毫米)<span style="font-weight:400;color:#94a3b8;font-size:12px"> 圆度/圆柱度</span></label>
+        <label>直径 d (mm/毫米)<span style="font-weight:400;color:#64748b;font-size:13px"> 圆度/圆柱度</span></label>
         <input type="number" id="diamInput" value="50" min="0" max="10000" step="1" class="dim-input" placeholder="输入直径">
       </div>
     </div>
@@ -528,7 +528,7 @@ function queryByGrade() {
   html += '<div class="info-item" style="margin-top:12px">'
     + '<div class="info-label">同类定向公差（三项同值）</div>'
     + '<div class="info-value">平行度 / 垂直度 / 倾斜度 —— 同为 ' + tol + ' μm'
-    + '<div style="font-size:12px;color:#888;margin-top:4px">'
+    + '<div style="font-size:13px;color:#64748b;margin-top:4px">'
     + '依据 GB/T 1184 表 B3：平行度、垂直度、倾斜度三项取同一公差值（表 B3 有自己的数值，不能套用直线度/平面度的表 B1），主参数取「被测要素的长度 L」；'
     + '若被测要素是整条直线或整个平面，用上面的长度即可。</div></div></div>';
   }

@@ -5,8 +5,8 @@
  * fit-badge       间隙 / 过渡 / 过盈 徽标
  * answer-advice   结果卡内的一行用法说明
  */
-.answer-pref{display:inline-block;margin-left:4px;padding:0 6px;border-radius:999px;background:#eff6ff;color:#1d4ed8;font-size:11px;font-weight:600}
-.fit-badge{display:inline-block;padding:2px 8px;border-radius:999px;font-size:12px;font-weight:600;white-space:nowrap}
+.answer-pref{display:inline-block;margin-left:4px;padding:0 6px;border-radius:999px;background:#eff6ff;color:#1d4ed8;font-size:13px;font-weight:600}
+.fit-badge{display:inline-block;padding:2px 8px;border-radius:999px;font-size:13px;font-weight:600;white-space:nowrap}
 .fit-badge.clearance{background:#ecfdf5;color:#047857}
 .fit-badge.transition{background:#fffbeb;color:#b45309}
 .fit-badge.interference{background:#fef2f2;color:#b91c1c}
@@ -17,7 +17,7 @@
 .answer-card{border:2px solid #2563eb;background:#f8fbff;border-radius:12px;padding:14px 16px;margin:0 0 4px;overflow-wrap:anywhere}
 .answer-card.exact{border-color:#16a34a;background:#f6fdf8}
 .answer-card.none{border-color:#f59e0b;background:#fffbeb}
-.answer-label{font-size:12.5px;color:#475569;font-weight:600;margin:0 0 4px}
+.answer-label{font-size:13px;color:#475569;font-weight:600;margin:0 0 4px}
 .answer-title{font-family:ui-monospace,Consolas,monospace;font-size:30px;font-weight:700;color:#0f172a;line-height:1.25;margin:0 0 6px;display:flex;flex-wrap:wrap;align-items:center;gap:8px}
 .answer-title .fit-badge{font-family:inherit;font-size:13px}
 .answer-none{font-size:20px;font-weight:700;color:#b45309;margin:0 0 6px}
@@ -30,9 +30,9 @@
 .answer-alt{border:1px solid #e2e8f0;border-radius:10px;padding:9px 12px;background:#fff;display:flex;flex-direction:column;gap:2px;min-width:0;overflow-wrap:anywhere}
 .answer-alt-title{font-family:ui-monospace,Consolas,monospace;font-weight:700;font-size:15px;color:#0f172a;display:flex;flex-wrap:wrap;align-items:center;gap:4px}
 .answer-alt-line{font-size:13px;color:#334155;line-height:1.6}
-.answer-alt-line.muted{color:#64748b;font-size:12.5px}
+.answer-alt-line.muted{color:#64748b;font-size:13px}
 .answer-alt-line.warn{color:#b45309}
-.answer-tag-muted{display:inline-block;padding:0 6px;border-radius:999px;background:#f1f5f9;color:#64748b;font-size:11px;font-weight:600;font-family:system-ui,sans-serif}
+.answer-tag-muted{display:inline-block;padding:0 6px;border-radius:999px;background:#f1f5f9;color:#64748b;font-size:13px;font-weight:600;font-family:system-ui,sans-serif}
 .answer-alt-title .answer-pref,.answer-alt-title .fit-badge{font-family:system-ui,sans-serif;margin-left:0}
 
 /* 句子式标题（如「Φ50 H7/g6：间隙 9–50 μm，间隙配合」）：比代号标题小一号、不用等宽字 */

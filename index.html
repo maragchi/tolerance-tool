@@ -48,9 +48,9 @@ var _hmt=_hmt||[];(function(){if(window.__NO_ANALYTICS__)return;var hm=document.
 .faq-section h2 { font-size: 18px; margin-bottom: 16px; color: #1a1a1a; }
 .faq-item { background: #fff; border-radius: 8px; margin-bottom: 8px; box-shadow: 0 1px 2px rgba(0,0,0,0.06); }
 .faq-item summary { padding: 14px 20px; cursor: pointer; font-size: 14px; font-weight: 500; color: #333; list-style: none; display: flex; justify-content: space-between; align-items: center; }
-.faq-item summary::after { content: "+"; font-size: 18px; color: #999; transition: transform 0.2s; }
+.faq-item summary::after { content: "+"; font-size: 18px; color: #64748b; transition: transform 0.2s; }
 .faq-item[open] summary::after { content: "−"; }
-.faq-item .faq-answer { padding: 0 20px 14px; font-size: 13px; color: #666; line-height: 1.8; }
+.faq-item .faq-answer { padding: 0 20px 14px; font-size: 14px; color: #334155; line-height: 1.8; }
 /* 隐藏但保留给读屏/搜索的页面主标题 */
 .sr-only{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
 
@@ -77,14 +77,14 @@ var _hmt=_hmt||[];(function(){if(window.__NO_ANALYTICS__)return;var hm=document.
 /* 负左边距 = 图标左侧留白（描边到 viewBox 边的距离），让「图标墨迹 + 文字墨迹」整体居中 */
 #dashKeyway .dash-ic,#dashRough .dash-ic{margin-left:-2px}#dashCirclip .dash-ic,#dashReverse .dash-ic{margin-left:-2.5px}#dashForm .dash-ic,#dashCylinder .dash-ic{margin-left:-.5px}
 .dash-head h2 a:hover,.dash-head h2 a:focus-visible{color:#1d4ed8}
-.dash-more{grid-column:3;justify-self:end;font-size:12.5px;color:#1d4ed8;text-decoration:none;white-space:nowrap}
+.dash-more{grid-column:3;justify-self:end;font-size:13px;color:#1d4ed8;text-decoration:none;white-space:nowrap}
 .dash-more:hover,.dash-more:focus-visible{color:#1e40af;text-decoration:underline}
 .dash-form{display:flex;flex-wrap:wrap;gap:12px 14px;align-items:flex-end}
 .dash-f{display:flex;flex-direction:column;gap:3px;min-width:0;flex:1 1 110px;max-width:170px}
 .dash-f.wide{flex:1 1 220px;max-width:100%}
 .dash-f.seg{flex:0 0 auto;max-width:100%}
 .dash-f[hidden]{display:none}
-.dash-f label,.dash-f .dash-lab{font-size:11.5px;font-weight:600;color:#64748b;text-align:center;letter-spacing:.2px;line-height:1.4}
+.dash-f label,.dash-f .dash-lab{font-size:13px;font-weight:600;color:#64748b;text-align:center;letter-spacing:.2px;line-height:1.4}
 .dash-f select.csel-native{display:none}
 .dash-f .csel{width:100%}
 .dash-f .csel-btn{height:38px;font-size:14px}
@@ -106,13 +106,13 @@ var _hmt=_hmt||[];(function(){if(window.__NO_ANALYTICS__)return;var hm=document.
 .dash-res{margin-top:16px;padding-top:14px;border-top:1px dashed #e2e8f0;min-height:50px}
 .dash-main{font-size:17px;font-weight:600;color:#0f172a;line-height:1.45}
 .dash-line{font-size:13px;color:#334155;margin-top:4px;line-height:1.6}
-.dash-line .muted{color:#94a3b8}
+.dash-line .muted{color:#64748b}
 .dash-err{font-size:13px;color:#dc2626;margin:0}
 .dash-card .nw{white-space:nowrap}
 .dash-main .tag-ok{color:#15803d}
 .dash-main .tag-warn{color:#b45309}
 .dash-main .tag-bad{color:#dc2626}
-.dash-foot{margin:12px 0 0;font-size:12.5px}
+.dash-foot{margin:12px 0 0;font-size:13px}
 .dash-foot a{color:#2563eb;text-decoration:none}
 .dash-foot a:hover{text-decoration:underline}
 .dash-figs{display:grid;grid-template-columns:repeat(2,minmax(0,250px));justify-content:center;gap:12px;margin-top:16px;transition:opacity .16s ease}
@@ -122,7 +122,7 @@ var _hmt=_hmt||[];(function(){if(window.__NO_ANALYTICS__)return;var hm=document.
 .dash-fig{margin:0;min-width:0}
 .dash-fig[hidden]{display:none}
 .dash-fig svg{display:block;width:100%;height:auto}
-.dash-fig figcaption{font-size:11.5px;color:#94a3b8;text-align:center;margin-top:4px}
+.dash-fig figcaption{font-size:13px;color:#64748b;text-align:center;margin-top:4px}
 @media(max-width:760px){
   .dash-grid{grid-template-columns:minmax(0,1fr);gap:16px}
 }
@@ -173,10 +173,10 @@ var _hmt=_hmt||[];(function(){if(window.__NO_ANALYTICS__)return;var hm=document.
 .quick-fit{background:#fff;border-radius:10px;padding:18px 20px;margin-bottom:20px;
   box-shadow:0 1px 3px rgba(0,0,0,.1);border-top:3px solid #2563eb}
 .quick-fit .qf-title{font-size:14.5px;font-weight:600;color:#1a1a1a;margin-bottom:2px}
-.quick-fit .qf-sub{font-size:12.5px;color:#888;margin-bottom:14px}
+.quick-fit .qf-sub{font-size:13px;color:#64748b;margin-bottom:14px}
 .quick-form{display:flex;flex-wrap:wrap;justify-content:flex-start;gap:14px 20px;align-items:flex-end}   /* 三个胶囊不再均分整行：定宽、靠左，查询按钮紧跟其后 */
 .qf-field{display:flex;flex-direction:column;gap:3px;min-width:0;flex:0 1 190px;width:190px;max-width:190px}
-.qf-field label{font-size:12px;font-weight:600;color:#64748b;text-align:center;letter-spacing:.2px;line-height:1.4}
+.qf-field label{font-size:13px;font-weight:600;color:#64748b;text-align:center;letter-spacing:.2px;line-height:1.4}
 .qf-field select.csel-native{display:none}
 .qf-field .csel{width:100%}
 .qf-field .csel-btn{height:44px}
@@ -202,7 +202,7 @@ var _hmt=_hmt||[];(function(){if(window.__NO_ANALYTICS__)return;var hm=document.
 .qf-go{height:44px;padding:0 26px;font:inherit;font-size:14.5px;font-weight:600;color:#fff;
   background:#2563eb;border:0;border-radius:999px;cursor:pointer;transition:background .16s ease;white-space:nowrap}
 .qf-go:hover{background:#1d4ed8}
-.qf-hint{font-size:12.5px;color:#888;margin-top:12px;line-height:1.6}
+.qf-hint{font-size:13px;color:#64748b;margin-top:12px;line-height:1.6}
 .qf-hint a{color:#2563eb;text-decoration:none}
 @media(max-width:640px){
   .quick-form{display:grid;grid-template-columns:1fr 1fr;gap:12px}
@@ -572,7 +572,7 @@ var _hmt=_hmt||[];(function(){if(window.__NO_ANALYTICS__)return;var hm=document.
 <!-- BEGIN engineering-guides-entry --><section class="tool-notes"><p class="notes-kicker">读懂结果，再用到图纸</p><h2>原创工程使用指南</h2><div class="guide-related"><a href="/guides/straightness-vs-flatness/"><strong>直线度、平面度和未注公差：从图纸要求到检验思路</strong><span>用基板实例区分直线度、平面度、平行度和尺寸公差，说明公差带、单位换算、等级查询及GB/T 1184与ISO 2768-2的版次边界。</span></a><a href="/guides/keyway-dimensions/"><strong>平键键槽怎么标：分清t₁、t₂、d−t₁和d+t₂</strong><span>用25 mm轴径的8×7平键算例解释轴槽与毂槽的尺寸关系、宽度配合、档位边界和常见标注错误，并链接GB/T 1095官方信息。</span></a><a href="/guides/retaining-ring-grooves/"><strong>孔用还是轴用卡簧？沟槽尺寸与装配检查指南</strong><span>区分孔用和轴用弹性挡圈，说明公称直径、槽径、槽宽、槽深和槽边距，用公式实例解释易错点及承载检查边界。</span></a></div><p><a href="/guides/">查看全部指南 →</a></p></section><!-- END engineering-guides-entry -->
 <!-- BEGIN resources-entry --><section class="tool-notes"><p class="notes-kicker">核对原标准</p><h2>标准与资料目录</h2><p>公差配合、未注公差、形位公差、键槽、卡簧槽、粗糙度和气缸相关的国标、ISO 标准与厂家资料官方入口，按工具分组整理，共 34 条。</p><p><a href="/resources/">打开标准与资料目录 →</a></p></section><!-- END resources-entry -->
 <div class="site-footer">
-  <p>公差工具站 | 数据依据国家标准，已与标准原文核对</p>
+  <p>公差工具站 | <span class="footer-trust">数据依据国家标准，已与标准原文核对</span></p>
   <p style="margin-top:4px"><a href="mailto:2430496069@qq.com?subject=%E5%85%AC%E5%B7%AE%E5%B7%A5%E5%85%B7%E5%8F%8D%E9%A6%88%EF%BC%9A%E9%97%AE%E9%A2%98%20%2F%20%E5%BB%BA%E8%AE%AE">反馈问题 / 建议</a> · 工具持续更新中</p>
 <nav class="footer-links" aria-label="网站信息">
   <a href="/privacy/">隐私政策</a>

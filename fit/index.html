@@ -32,8 +32,8 @@ h.className=h.className.replace(" has-drawer","");}},1200);})();</script>
 <style>
 /* ==== DEMO：CAD 动态尺寸图（由 gen_site_demo.py 注入，删掉这段即恢复原样）==== */
 .demo-badge{display:inline-block;vertical-align:middle;margin-left:8px;padding:2px 8px;border-radius:999px;
-  background:#fef3c7;border:1px solid #fcd34d;color:#92400e;font-size:11px;font-weight:600;letter-spacing:.5px;vertical-align:2px}
-.cad-intro{font-size:12.5px;color:#475569;line-height:1.85;margin-bottom:14px}
+  background:#fef3c7;border:1px solid #fcd34d;color:#92400e;font-size:13px;font-weight:600;letter-spacing:.5px;vertical-align:2px}
+.cad-intro{font-size:14px;color:#475569;line-height:1.85;margin-bottom:14px}
 .cad-intro b{color:#0f172a}
 .cad-figs{display:grid;grid-template-columns:1fr 1fr;gap:6px}
 .cad-figbox{min-width:0}
@@ -44,7 +44,7 @@ h.className=h.className.replace(" has-drawer","");}},1200);})();</script>
 .cad-figwrap > svg{display:block;width:100%;height:auto}
 /* 图题：塞进图框里、图的正下方 */
 .cad-figcap{margin-top:6px;padding-top:6px;border-top:1px dashed #e2e8f0;text-align:center;
-  font-size:12.5px;font-weight:600;color:#475569}
+  font-size:13px;font-weight:600;color:#475569}
 .cad-figcap span{font-weight:500;color:#2563eb;font-family:ui-monospace,Consolas,monospace}
 /* 放大按钮（右上角）+ 旋转按钮（左上角）+ 全屏查看 */
 .cad-rot{position:absolute;top:5px;left:5px;z-index:2;width:26px;height:26px;padding:0;
@@ -75,12 +75,12 @@ h.className=h.className.replace(" has-drawer","");}},1200);})();</script>
   box-shadow:0 2px 10px rgba(15,23,42,.22)}
 body.cad-zoom-open{overflow:hidden}
 /* 图例：一条一行（横着排太费劲） */
-.cad-legend{display:flex;flex-direction:column;gap:5px;margin-top:12px;font-size:12px;color:#94a3b8;line-height:1.5}
+.cad-legend{display:flex;flex-direction:column;gap:5px;margin-top:12px;font-size:13px;color:#64748b;line-height:1.5}
 .cad-legend .lg-item{display:flex;align-items:center;gap:8px}
 .cad-legend i{display:inline-block;width:10px;height:10px;border-radius:2px;flex-shrink:0}
-.cad-note{font-size:12px;color:#64748b;margin-top:8px;line-height:1.85}
+.cad-note{font-size:13px;color:#64748b;margin-top:8px;line-height:1.85}
 .cad-note b{color:#0f172a;font-family:ui-monospace,Consolas,monospace}
-.cad-dim{color:#94a3b8}
+.cad-dim{color:#64748b}
 @media(max-width:680px){.cad-figs{grid-template-columns:1fr}}
 /* keyway 页：断面图标题居中（这页的图块标题不加标签） */
 .kw-fig .dwg-head{justify-content:center}
@@ -123,7 +123,7 @@ var _hmt=_hmt||[];(function(){if(window.__NO_ANALYTICS__)return;var hm=document.
 :root{
   --bg:#f8fafc; --surface:#fff; --surface-2:#f1f5f9; --surface-3:#e2e8f0;
   --border:#e2e8f0; --border-strong:#cbd5e1;
-  --text-1:#0f172a; --text-2:#475569; --text-3:#94a3b8;
+  --text-1:#0f172a; --text-2:#475569; --text-3:#5d6e86;
   --primary:#2563eb; --primary-hover:#1d4ed8; --primary-soft:#eff6ff; --primary-border:#bfdbfe;
   --clearance:#3b82f6; --transition:#22c55e; --interference:#ef4444;
   --dev-up:#dc2626; --dev-down:#1d4ed8;
@@ -140,7 +140,7 @@ body{font-family:var(--sans);background:var(--bg);color:var(--text-1);font-size:
 /* 顶栏不再单独覆盖配色 —— 恢复全站统一的蓝底白字。
    （设计系统 v1 曾把这里改成白底，结果：① 跟其他 5 个页面不一致；
      ② 移动端抽屉按钮是白底衬，在白底顶栏上完全看不见。） */
-.breadcrumb{color:var(--text-3);font-size:12px}
+.breadcrumb{color:var(--text-3);font-size:13px}
 .breadcrumb a{color:var(--text-2)}
 .breadcrumb a:hover{color:var(--primary)}
 h1{font-size:28px;font-weight:700;letter-spacing:-.02em;margin-bottom:8px}
@@ -152,7 +152,7 @@ h1{font-size:28px;font-weight:700;letter-spacing:-.02em;margin-bottom:8px}
 .card h2{font-size:16px;font-weight:600;color:var(--text-1);margin-bottom:16px;display:flex;align-items:center;gap:8px}
 
 /* ---- 表单 ---- */
-.input-group label{font-size:12px;color:var(--text-2);font-weight:500;margin-bottom:6px}
+.input-group label{font-size:13px;color:var(--text-2);font-weight:500;margin-bottom:6px}
 .input-group input,.input-group select{font-family:var(--sans);font-size:14px;padding:9px 12px;border:1px solid var(--border-strong);border-radius:var(--r-sm);background:var(--surface);color:var(--text-1);
   transition:border-color var(--dur-fast) var(--ease),box-shadow var(--dur-fast) var(--ease)}
 .input-group input:hover,.input-group select:hover{border-color:#94a3b8}
@@ -161,7 +161,7 @@ h1{font-size:28px;font-weight:700;letter-spacing:-.02em;margin-bottom:8px}
 .code-select{min-width:150px;font-family:var(--mono);font-size:15px;font-weight:600}
 
 /* ---- 快捷选择（默认收起，点击展开） ---- */
-.quick-toggle{display:inline-flex;align-items:center;gap:6px;font:inherit;font-size:12px;font-weight:500;color:var(--text-2);
+.quick-toggle{display:inline-flex;align-items:center;gap:6px;font:inherit;font-size:13px;font-weight:500;color:var(--text-2);
   background:var(--surface);border:1px solid var(--border);border-radius:var(--r-full);padding:6px 13px;cursor:pointer;
   transition:all var(--dur-fast) var(--ease);margin-top:12px}
 .quick-toggle:hover{background:var(--primary-soft);color:var(--primary);border-color:var(--primary-border)}
@@ -170,21 +170,21 @@ h1{font-size:28px;font-weight:700;letter-spacing:-.02em;margin-bottom:8px}
 .quick-picks{display:none;flex-wrap:wrap;gap:6px;margin-top:10px;align-items:center}
 .quick-picks.open{display:flex}
 .qp-label{display:none}
-.quick-picks button{font:inherit;font-size:12px;font-weight:500;padding:5px 12px;background:var(--surface);color:var(--text-2);
+.quick-picks button{font:inherit;font-size:13px;font-weight:500;padding:5px 12px;background:var(--surface);color:var(--text-2);
   border:1px solid var(--border);border-radius:var(--r-full);cursor:pointer;transition:all var(--dur-fast) var(--ease)}
 .quick-picks button:hover{background:var(--primary-soft);color:var(--primary);border-color:var(--primary-border)}
 .quick-picks button.on{background:var(--primary);color:#fff;border-color:var(--primary)}
-.hint{font-size:12px;color:var(--text-3);margin-top:10px}
+.hint{font-size:13px;color:var(--text-3);margin-top:10px}
 .error{color:var(--interference);font-size:13px;margin-top:10px;padding:10px 14px;background:#fef2f2;border:1px solid #fecaca;border-radius:var(--r-sm)}
 
 /* ---- 结果表格 ---- */
 .result-table{width:100%;border-collapse:collapse;margin-top:14px;font-size:13px}
-.result-table th{text-align:left;padding:9px 12px;font-size:12px;font-weight:500;color:var(--text-3);background:transparent;   /* 用户要求：去掉表头列的底色 */border-bottom:1px solid var(--border)}
+.result-table th{text-align:left;padding:9px 12px;font-size:13px;font-weight:500;color:var(--text-3);background:transparent;   /* 用户要求：去掉表头列的底色 */border-bottom:1px solid var(--border)}
 .result-table td{padding:10px 12px;border-bottom:1px solid var(--surface-2);transition:background var(--dur-fast) var(--ease)}
 .result-table tbody tr:hover td,.result-table tr:hover td{background:#fafbfc}
 .result-table tr:last-child td{border-bottom:none}
 .result-table .value{font-family:var(--mono);font-size:14px;font-weight:600;color:var(--text-1)}
-.dev-key{font-size:12px;font-weight:500;color:var(--text-3)}
+.dev-key{font-size:13px;font-weight:500;color:var(--text-3)}
 .dev-key.up{color:var(--dev-up)}
 .dev-key.down{color:var(--dev-down)}
 .dev-up{color:var(--dev-up);font-weight:700;font-family:var(--mono)}
@@ -193,7 +193,7 @@ h1{font-size:28px;font-weight:700;letter-spacing:-.02em;margin-bottom:8px}
 /* ---- 配合色条 ---- */
 .fit-banner{display:flex;align-items:center;gap:10px;padding:13px 16px;border-radius:var(--r-md);margin:16px 0 4px;font-size:14px;font-weight:600}
 .fit-banner .dot{width:10px;height:10px;border-radius:50%;flex-shrink:0}
-.fit-banner .banner-note{font-size:12px;font-weight:400;color:var(--text-2);margin-left:auto;text-align:right}
+.fit-banner .banner-note{font-size:13px;font-weight:400;color:var(--text-2);margin-left:auto;text-align:right}
 .fit-banner.clearance{background:#eff6ff;border-left:4px solid var(--clearance);color:#1e40af}
 .fit-banner.clearance .dot{background:var(--clearance)}
 .fit-banner.transition{background:#f0fdf4;border-left:4px solid var(--transition);color:#166534}
@@ -205,10 +205,10 @@ h1{font-size:28px;font-weight:700;letter-spacing:-.02em;margin-bottom:8px}
 .card-split{display:flex;gap:20px;align-items:flex-start}
 .card-main{flex:1 1 auto;min-width:0}
 .example-box{flex:0 0 262px;background:var(--surface-2);border:1px solid var(--border);border-radius:var(--r-md);padding:16px}
-.example-box .ex-title{font-size:12px;color:var(--text-3);margin-bottom:10px;font-weight:500}
+.example-box .ex-title{font-size:13px;color:var(--text-3);margin-bottom:10px;font-weight:500}
 .example-box svg{display:block;width:100%;height:auto}
 .example-box .ex-row{padding:5px 0;font-family:var(--mono);font-size:13px}
-.example-box .ex-note{font-size:11px;color:var(--text-3);margin-top:10px;padding-top:10px;border-top:1px dashed var(--border-strong);line-height:1.7}
+.example-box .ex-note{font-size:13px;color:var(--text-3);margin-top:10px;padding-top:10px;border-top:1px dashed var(--border-strong);line-height:1.7}
 @media(max-width:680px){.card-split{flex-direction:column}.example-box{flex:1 1 auto;width:100%}}
 
 /* ---- 公差带示意图 ---- */
@@ -372,7 +372,7 @@ select.code-select{
 .single-body .cad-single{margin:0}
 .single-body .cad-single .cad-figbox{max-width:none}
 .single-body #singleResult{min-width:0}
-.single-body #singleResult .result-table{font-size:12.5px}
+.single-body #singleResult .result-table{font-size:13px}
 @media(max-width:860px){.single-body{grid-template-columns:1fr}}
 
 /* ===== P0：配合查询左右分栏 + 复制按钮 + 公差带图字号 ===== */
@@ -381,7 +381,7 @@ select.code-select{
 .fit-col-figs{min-width:0}
 .fit-col-figs .cad-pair-wrap{margin-top:0}
 .fit-col-figs .cad-figs{gap:12px}
-.fit-col-figs .cad-legend{font-size:12px}
+.fit-col-figs .cad-legend{font-size:13px}
 @media(max-width:1000px){
   .fit-body{grid-template-columns:1fr}
 }
@@ -389,7 +389,7 @@ select.code-select{
 .result-actions{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}
 .copy-btn{
   display:inline-flex;align-items:center;gap:6px;height:32px;padding:0 14px;
-  font-size:12.5px;font-weight:600;color:#1e40af;background:#eff6ff;
+  font-size:13px;font-weight:600;color:#1e40af;background:#eff6ff;
   border:1px solid #bfdbfe;border-radius:999px;cursor:pointer;
   transition:background var(--dur-fast) var(--ease),border-color var(--dur-fast) var(--ease)
 }
@@ -460,13 +460,13 @@ select.code-select{
 .fit-ref h3{font-size:13.5px;margin:16px 0 6px;color:var(--text-1)}
 .fit-ref p{font-size:13px;line-height:1.75;color:var(--text-2);margin:0 0 8px}
 .fit-ref .ref-wrap{overflow-x:auto;margin:8px 0 4px}
-.fit-ref table{width:100%;border-collapse:collapse;font-size:12.5px;min-width:560px}
+.fit-ref table{width:100%;border-collapse:collapse;font-size:13px;min-width:560px}
 .fit-ref th,.fit-ref td{border:1px solid #e2e8f0;padding:8px 10px;text-align:center;vertical-align:middle}
 .fit-ref thead th{background:#f1f5f9;color:#334155;font-weight:600;white-space:nowrap}
 .fit-ref tbody tr:nth-child(even){background:#fafbfc}
 .fit-ref td.fit-code{font-family:var(--mono);font-weight:600;white-space:nowrap}
 .fit-ref td.fit-left{text-align:left;line-height:1.6}
-.fit-ref .fit-type{display:inline-block;padding:1px 9px;border-radius:999px;font-size:11.5px;font-weight:600;white-space:nowrap}
+.fit-ref .fit-type{display:inline-block;padding:1px 9px;border-radius:999px;font-size:13px;font-weight:600;white-space:nowrap}
 .fit-ref .fit-type.clearance{background:#eff6ff;color:#1d4ed8;border:1px solid #bfdbfe}
 .fit-ref .fit-type.transition{background:#f5f3ff;color:#6d28d9;border:1px solid #ddd6fe}
 .fit-ref .fit-type.interference{background:#fff7ed;color:#c2410c;border:1px solid #fed7aa}
@@ -485,10 +485,10 @@ select.code-select{
 .member-card.member-shaft{border-top-color:#d97706}
 .member-head{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin-bottom:10px}
 .member-head .input-group{flex:1 1 auto;min-width:0;display:flex;flex-direction:column;gap:6px}
-.member-head .input-group label{font-size:12.5px;color:#555}
+.member-head .input-group label{font-size:13px;color:#555}
 .member-head .csel{width:100%}
 .member-tag{
-  flex:0 0 auto;font-size:11.5px;font-weight:600;padding:3px 10px;border-radius:999px;
+  flex:0 0 auto;font-size:13px;font-weight:600;padding:3px 10px;border-radius:999px;
   background:#f1f5f9;color:#475569;border:1px solid #e2e8f0
 }
 .member-hole .member-tag{background:#eff6ff;color:#1d4ed8;border-color:#bfdbfe}
@@ -496,7 +496,7 @@ select.code-select{
 .member-info{min-width:0}
 .member-info .tol-chart{margin:4px auto 10px;max-width:400px}
 .member-info .tol-chart svg{width:100%;height:auto}
-.member-table{font-size:12.5px}
+.member-table{font-size:13px}
 .member-fig{margin-top:12px}
 .member-fig .cad-figbox{max-width:none;margin:0}
 .member-fig .cad-figwrap{max-width:320px;margin:0 auto}
@@ -523,7 +523,7 @@ select.code-select{
 
 /* 成员卡两个标题：实心胶囊，醒目 */
 .member-head .input-group label{
-  display:inline-block;align-self:flex-start;font-size:12.5px;font-weight:700;
+  display:inline-block;align-self:flex-start;font-size:13px;font-weight:700;
   padding:4px 12px;border-radius:999px;letter-spacing:.2px
 }
 /* 胶囊 / 公差带图 / 表格：一列等宽 */
@@ -535,7 +535,7 @@ select.code-select{
 .member-fig .cad-figwrap{max-width:440px;margin:0 auto;border:0;border-radius:0;padding:0;background:transparent;box-shadow:none}
 
 /* banner 里「怎么装入」的注释 */
-.banner-asm{display:block;margin-top:2px;font-size:12px;color:#475569}
+.banner-asm{display:block;margin-top:2px;font-size:13px;color:#475569}
 .fit-banner{flex-wrap:wrap}
 .fit-banner .banner-note{margin-left:auto}
 
@@ -546,7 +546,7 @@ select.code-select{
   display:flex;align-items:center;gap:8px
 }
 .fit-ref > summary::-webkit-details-marker{display:none}
-.fit-ref > summary::after{content:"+";margin-left:auto;font-size:18px;color:#94a3b8;font-weight:400}
+.fit-ref > summary::after{content:"+";margin-left:auto;font-size:18px;color:#64748b;font-weight:400}
 .fit-ref[open] > summary::after{content:"−"}
 .fit-ref > summary:hover{background:#f8fafc}
 .fit-ref .fit-ref-body{padding:0 20px 18px}
@@ -567,7 +567,7 @@ select.code-select{
 .fit-banner{flex-wrap:wrap}
 .fit-banner .banner-note{margin-left:auto;white-space:normal}
 .fit-banner .banner-asm{
-  flex:1 1 100%;display:block;margin-top:4px;font-size:12px;color:#475569;
+  flex:1 1 100%;display:block;margin-top:4px;font-size:13px;color:#475569;
   white-space:normal;word-break:break-word
 }
 
@@ -1157,7 +1157,7 @@ z
 <!-- 广告位：300x250，查询结果卡之后、参考资料之前 -->
 
 <details class="card fit-ref" id="fitRef">
-  <summary>配合代号怎么读？常用配合怎么选 <span style="font-size:12.5px;font-weight:400;color:#94a3b8">点开查看</span></summary>
+  <summary>配合代号怎么读？常用配合怎么选 <span style="font-size:13px;font-weight:400;color:#64748b">点开查看</span></summary>
   <div class="fit-ref-body">
   <h3>配合代号怎么读</h3>
   <p>工程图上最常见的写法是 <b>Φ50 H7/g6</b>：前面是基本尺寸（50 mm），中间是大写 <b>H7</b> 表示孔的公差带，

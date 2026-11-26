@@ -36,7 +36,7 @@
     '.pwa-bar img{width:34px;height:34px;border-radius:9px;flex-shrink:0}',
     '.pwa-bar .pwa-txt{flex:1 1 auto;line-height:1.45;min-width:0}',
     '.pwa-bar .pwa-txt b{display:block;font-size:13.5px;margin-bottom:1px}',
-    '.pwa-bar .pwa-txt span{color:#94a3b8;font-size:12px}',
+    '.pwa-bar .pwa-txt span{color:#94a3b8;font-size:13px}',
     '.pwa-bar .pwa-btn{background:#2563eb;color:#fff;border:none;border-radius:999px;padding:9px 18px;',
     'font-size:13px;font-weight:600;cursor:pointer;flex-shrink:0;font-family:inherit;white-space:nowrap;line-height:1.4}',
     '.pwa-bar .pwa-btn:active{transform:scale(.97)}',
@@ -64,7 +64,7 @@
     'width:30px;height:30px;border-radius:50%;font-size:16px;color:#475569;cursor:pointer}',
     '.pwa-modal-inner .pwa-ok{width:100%;background:#2563eb;color:#fff;border:none;border-radius:10px;',
     'padding:12px;font-size:14px;font-weight:600;cursor:pointer;font-family:inherit}',
-    '.pwa-tip{background:#eff6ff;border:1px solid #bfdbfe;color:#1e40af;border-radius:8px;padding:9px 12px;font-size:12.5px;margin-bottom:14px}'
+    '.pwa-tip{background:#eff6ff;border:1px solid #bfdbfe;color:#1e40af;border-radius:8px;padding:9px 12px;font-size:13px;margin-bottom:14px}'
   ].join('');
 
   function injectStyle() {
